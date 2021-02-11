@@ -13,7 +13,7 @@
 - serial port interface, 
 - the need for a $100 hardware dongle
 
-### 
+### Pointers:
 These are meant to be NEWBIE tuning tips, like Microtech tuning for dummies style. This may sound like common sense to many of you, but we all have to start somewhere. I certainly would have found this helpful if I were reading it a month ago. As a side note, I only street tuned cruise and upto 3 psi due to lack of traction.
 
 First off, you need to follow the microtech instructions. Set your TPS. Get a base timing map from the sticky. Make sure all your sensors work. Set your static timing with light. You also probably need a wideband.
