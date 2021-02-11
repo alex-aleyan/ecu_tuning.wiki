@@ -6,3 +6,6 @@
 - Text Boooks:
     - Performance Fuel Injection Systems HP1557
     - Maximum Boost: Designing, Testing and Installing Turbocharger Systems (Engineering and Performance) by Corky Bell
+- ECUs:
+    - Megasquirt 1
+    - Haltech
