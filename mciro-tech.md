@@ -1,1 +1,0 @@
-https://www.rx7club.com/microtech-111/newbie-microtech-tuning-tips-1088559/
