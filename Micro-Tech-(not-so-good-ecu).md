@@ -1,6 +1,18 @@
 ### References:
 - https://www.rx7club.com/microtech-111/newbie-microtech-tuning-tips-1088559/
 
+### Drawbacks:
+- No closed loop AFR controls. 
+- No 3D ignition map. 
+- Terrible interpolation, 
+- no configurable I/O, 
+- no engine protection features at all, 
+- no saving maps to disk, 
+- no advanced data logging, 
+- must go back to Microtech for config changes, 
+- serial port interface, 
+- the need for a $100 hardware dongle
+
 ### 
 These are meant to be NEWBIE tuning tips, like Microtech tuning for dummies style. This may sound like common sense to many of you, but we all have to start somewhere. I certainly would have found this helpful if I were reading it a month ago. As a side note, I only street tuned cruise and upto 3 psi due to lack of traction.
 
