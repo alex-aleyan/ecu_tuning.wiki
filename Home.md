@@ -9,3 +9,4 @@
 - ECUs:
     - Megasquirt 1
     - Haltech
+    - [versatuner](https://www.versatuner.com/features/mazda-rx-8-gen1)
